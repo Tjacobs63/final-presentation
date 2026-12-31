@@ -19,10 +19,9 @@ usersData.map(
 main();
 
 function showUserPosts(id){
+localStorage.setItem("id", id);
+  window.location.href = `${window.location.origin}./user.html`;
 
-  console.log(window.location);
-  window.location.href = `http://http://127.0.0.1:5500/user.html`
-  console.log(id);
 }
 function userHTML(user){
   return`<div class="user-card" onclick="showUserPosts(${user.id})"
