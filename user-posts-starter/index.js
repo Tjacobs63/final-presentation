@@ -19,10 +19,10 @@ usersData.map((user) =>
        
 </div>
     
-</div>
+</div>`
 
-)
-.join("");
+).join("")
+);
 
 }
 
