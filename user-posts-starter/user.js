@@ -31,5 +31,5 @@ postListEl.innerHTML = postsData.map(post => postHTML(post))
     </div>
         `
  }
+ renderPosts(id);
 
-main();
